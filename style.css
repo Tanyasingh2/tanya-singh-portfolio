@@ -1,0 +1,78 @@
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #f7f7f7;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 16px;
+    color: #555;
+}
+
+.intro {
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+.category {
+    margin-bottom: 40px;
+}
+
+.category h2 {
+    font-size: 24px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.work {
+    margin-bottom: 20px;
+}
+
+.work h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.work p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.work a {
+    text-decoration: none;
+    color: #1a4ed8;
+    font-size: 14px;
+}
+
+.work a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 40px;
+}
